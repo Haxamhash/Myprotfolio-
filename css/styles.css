@@ -347,11 +347,10 @@ textarea {
    ========================================================================== */
 
 .hero-section {
-  min-height: calc(100vh - 76px);
-  min-height: calc(100dvh - 76px);
+  min-height: clamp(540px, 78vh, 720px);
   display: flex;
   align-items: center;
-  padding-block: clamp(40px, 6vw, 72px);
+  padding-block: clamp(36px, 5vw, 64px);
 }
 
 .hero-grid {
