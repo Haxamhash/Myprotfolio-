@@ -1991,3 +1991,27 @@ textarea {
     border-radius: var(--radius-md);
   }
 }
+
+@media (max-width: 960px) {
+  .skills-cards-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .contact-card {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 760px) {
+  .skills-cards-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .contact-details-list {
+    max-width: 100%;
+  }
+
+  .contact-detail-row {
+    word-break: break-word;
+  }
+}
